@@ -74,7 +74,7 @@ RUN curl -fsSL "https://github.com/mvdan/sh/releases/download/v${SHFMT_VERSION}/
         -o /tmp/hcloud.tar.gz && tar -xzf /tmp/hcloud.tar.gz -C /usr/local/bin hcloud && rm /tmp/hcloud.tar.gz
 
 # ── npm global tools ─────────────────────────────────────────────────────────
-RUN npm install -g wrangler gitnexus
+RUN npm install -g wrangler
 
 # ── Playwright Chromium (system deps) ────────────────────────────────────────
 RUN npx playwright install-deps chromium
